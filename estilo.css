@@ -512,6 +512,23 @@ header .logo:hover img {
     height: 0.85em;
 }
 
+/* Linha com mais de um link no cartão do portfólio */
+.portfolio-acoes {
+    margin-top: auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 22px;
+}
+
+.portfolio-acoes .portfolio-link {
+    margin-top: 0;
+}
+
+.portfolio-acoes a.portfolio-link {
+    font-weight: inherit;
+}
+
 .portfolio-link:hover {
     color: var(--primary-color);
     text-decoration: underline;

@@ -38,6 +38,14 @@
         evluxeduca: {
             nome: 'EVLuxEduca',
             paginas: [{ arquivo: 'evluxeduca-1.webp', titulo: 'Página inicial', w: 1200, h: 5121 }]
+        },
+        mare: {
+            nome: 'Pousada Maré Dourada',
+            paginas: [{ arquivo: 'mare-1.webp', titulo: 'Página inicial', w: 1200, h: 9068 }]
+        },
+        areia: {
+            nome: 'Pousada Areia Morna',
+            paginas: [{ arquivo: 'areia-1.webp', titulo: 'Página inicial', w: 1200, h: 3259 }]
         }
     };
 
